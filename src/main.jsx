@@ -144,6 +144,13 @@ function App() {
 	const localizedProjects = projectsNewestFirst.map((project) => (isId ? { ...project, ...indonesianProjects[project.number] } : project));
 	const navLabels = isId ? { about: 'profil', projects: 'proyek', skills: 'keahlian', certifications: 'sertifikasi', contact: 'kontak' } : { about: 'about', projects: 'projects', skills: 'skills', certifications: 'certifications', contact: 'contact' };
 
+	const toggleLanguage = (event) => {
+		event.preventDefault();
+		event.stopPropagation();
+		setLanguage((currentLanguage) => (currentLanguage === 'en' ? 'id' : 'en'));
+		setOpen(false);
+	};
+
 	const go = (id) => {
 		document.getElementById(id)?.scrollIntoView({
 			behavior: 'smooth',
@@ -185,9 +192,6 @@ function App() {
 						data-aos-delay="500">
 						{isId ? 'Mari bicara' : 'Let’s talk'} ↗
 					</a>
-					<button className="language-toggle" onClick={() => setLanguage(isId ? 'en' : 'id')} aria-label="Change language">
-						{isId ? 'EN' : 'ID'}
-					</button>
 				</nav>
 
 				<button
@@ -195,6 +199,10 @@ function App() {
 					onClick={() => setOpen(!open)}
 					aria-label="Toggle navigation">
 					{open ? <X size={22} /> : <Menu size={22} />}
+				</button>
+
+				<button type="button" className="language-toggle" onClick={toggleLanguage} aria-label={isId ? 'Switch to English' : 'Beralih ke Bahasa Indonesia'} aria-pressed={isId}>
+					{isId ? 'EN' : 'ID'}
 				</button>
 			</header>
 

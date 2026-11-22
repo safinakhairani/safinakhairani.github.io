@@ -81,6 +81,7 @@ a {
 	font-size: 13px;
 }
 .language-toggle {
+	flex-shrink: 0;
 	border: 1px solid var(--line);
 	border-radius: 999px;
 	padding: 7px 10px;
@@ -929,9 +930,13 @@ footer {
 	}
 	.menu-btn {
 		display: block;
+		margin-left: auto;
 		position: relative;
 		z-index: 102;
 		padding: 8px;
+	}
+	.language-toggle {
+		margin-left: 8px;
 	}
 	.nav-links {
 		display: none;

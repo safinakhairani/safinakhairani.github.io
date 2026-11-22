@@ -109,13 +109,13 @@ const projectYear = (year) => Number(year.split('—').pop().trim());
 const projectsNewestFirst = [...projects].sort((a, b) => projectYear(b.year) - projectYear(a.year));
 
 const indonesianProjects = {
-	'01': { tag: 'ANALISIS PRODUK', description: 'Menguji pengalaman perbankan myBCA di smartwatch, termasuk NFC Pay, QRIS, dan transaksi tanpa kartu.', problem: 'Layar smartwatch terbatas, jadi setiap langkah dan pesan harus mudah dipahami.', contribution: 'Saat UAT, saya memeriksa alurnya dan memastikan informasi tetap akurat serta aman di Wear OS dan Watch OS.' },
-	'02': { tag: 'ANALISIS BISNIS', description: 'Menguji kampanye BCA dengan pengumpulan poin, partisipasi permainan, dan pembagian hadiah.', problem: 'Kampanye ini memiliki beberapa aturan terkait kelayakan nasabah, poin, partisipasi, dan pembagian hadiah.', contribution: 'Saya menjalankan skenario end-to-end, membandingkan hasil dengan requirement, dan berdiskusi dengan stakeholder saat ada perbedaan.' },
-	'03': { tag: 'ANALISIS PRODUK', description: 'Menguji perjalanan nasabah dalam permainan yang menggunakan poin, aturan kelayakan, dan pilihan hadiah.', problem: 'Permainan harus terasa sederhana bagi nasabah, tetapi perhitungan poin dan hadiahnya tetap akurat.', contribution: 'Saya menguji berbagai perjalanan nasabah, memeriksa aturan permainan, dan melaporkan masalah sebelum rilis.' },
-	'04': { tag: 'PRODUK DIGITAL', description: 'Menguji proses pengajuan kartu kredit digital di aplikasi myBCA.', problem: 'Proses pengajuan memiliki banyak tahap, sehingga setiap validasi dan perpindahan harus berjalan dengan baik.', contribution: 'Saya menangani pengujian end-to-end, regresi, dan UAT, lalu bekerja sama dengan analis dan developer untuk menyelesaikan masalah.' },
-	'05': { tag: 'PENGALAMAN PRODUK', description: 'Meninjau promosi BCA untuk BTS WORLD TOUR “ARIRANG” di Jakarta.', problem: 'Nasabah harus dapat menemukan detail promosi dengan cepat dan memahami langkah berikutnya.', contribution: 'Saya memeriksa informasi utama dan interaksi dari sudut pandang nasabah.' },
-	'06': { tag: 'PERJALANAN NASABAH', description: 'Menguji proses pembelian tiket pesawat melalui BCA Mobile Lifestyle.', problem: 'Nasabah membutuhkan langkah yang jelas dan informasi yang dapat diandalkan dari pencarian hingga pembayaran.', contribution: 'Saya menelusuri alur nasabah dan memeriksa interaksi penting di sepanjang proses.' },
-	'07': { tag: 'ANALISIS BISNIS', description: 'Mengerjakan kampanye Gebyar Hadiah BCA dan pengumuman penerima hadiahnya.', problem: 'Nasabah yang memeriksa hasil membutuhkan informasi pemenang dan hadiah yang jelas serta akurat.', contribution: 'Saya meninjau pengalaman tersebut dan memeriksa agar informasi penting tampil secara konsisten.' },
+	'01': { tag: 'ANALISIS PRODUK', description: 'Menganalisis pengalaman perbankan myBCA di smartwatch, termasuk NFC Pay, QRIS, dan transaksi tanpa kartu.', problem: 'Layar smartwatch sangat terbatas, sehingga setiap langkah dan pesan harus disampaikan dengan ringkas dan mudah dipahami.', contribution: 'Dalam proses UAT, saya menelusuri alur dan memastikan informasi tetap akurat serta aman di Wear OS dan Watch OS.' },
+	'02': { tag: 'ANALISIS BISNIS', description: 'Menganalisis kampanye BCA yang melibatkan pengumpulan poin, partisipasi permainan, dan distribusi hadiah.', problem: 'Kampanye ini memiliki aturan yang saling berkaitan, mulai dari kelayakan nasabah hingga perhitungan poin dan pembagian hadiah.', contribution: 'Saya menyusun dan menjalankan skenario end-to-end, membandingkan hasil dengan requirement bisnis, serta membahas temuan bersama stakeholder.' },
+	'03': { tag: 'ANALISIS PRODUK', description: 'Menganalisis customer journey dalam permainan yang melibatkan poin, kelayakan nasabah, dan pemilihan hadiah.', problem: 'Pengalaman bermain harus terasa sederhana, sementara perhitungan poin dan pilihan hadiah tetap mengikuti aturan kampanye.', contribution: 'Saya memetakan beberapa customer journey, memvalidasi aturan permainan, dan menyampaikan temuan sebelum rilis.' },
+	'04': { tag: 'PRODUK DIGITAL', description: 'Menganalisis alur pengajuan kartu kredit digital di aplikasi myBCA.', problem: 'Proses pengajuan terdiri dari banyak tahap, sehingga validasi dan perpindahan antarproses harus konsisten.', contribution: 'Saya menangani pengujian end-to-end, regresi, dan UAT, lalu berkoordinasi dengan analis serta developer untuk menindaklanjuti temuan.' },
+	'05': { tag: 'PENGALAMAN PRODUK', description: 'Meninjau pengalaman promosi BCA untuk BTS WORLD TOUR “ARIRANG” di Jakarta.', problem: 'Nasabah perlu menemukan informasi promosi dengan cepat dan memahami langkah yang harus dilakukan berikutnya.', contribution: 'Saya meninjau informasi utama dan interaksi dari sudut pandang nasabah.' },
+	'06': { tag: 'CUSTOMER JOURNEY', description: 'Menganalisis proses pembelian tiket pesawat melalui fitur BCA Mobile Lifestyle.', problem: 'Customer journey perlu memiliki langkah yang jelas dan informasi yang konsisten sejak pencarian hingga pembayaran.', contribution: 'Saya menelusuri alur nasabah dan memeriksa titik-titik interaksi penting di sepanjang proses.' },
+	'07': { tag: 'ANALISIS BISNIS', description: 'Mendukung pengalaman kampanye Gebyar Hadiah BCA dan pengumuman penerima hadiahnya.', problem: 'Nasabah membutuhkan informasi pemenang dan hadiah yang akurat, jelas, serta mudah ditemukan.', contribution: 'Saya meninjau pengalaman tersebut dan memastikan informasi penting tersampaikan secara konsisten.' },
 };
 
 const skills = ['Requirements analysis', 'User journey mapping', 'Process improvement', 'Stakeholder management', 'Cross-functional collaboration'];
@@ -142,7 +142,7 @@ function App() {
 	const [language, setLanguage] = useState('en');
 	const isId = language === 'id';
 	const localizedProjects = projectsNewestFirst.map((project) => (isId ? { ...project, ...indonesianProjects[project.number] } : project));
-	const navLabels = isId ? { about: 'tentang', projects: 'proyek', skills: 'keahlian', certifications: 'sertifikasi', contact: 'kontak' } : { about: 'about', projects: 'projects', skills: 'skills', certifications: 'certifications', contact: 'contact' };
+	const navLabels = isId ? { about: 'profil', projects: 'proyek', skills: 'keahlian', certifications: 'sertifikasi', contact: 'kontak' } : { about: 'about', projects: 'projects', skills: 'skills', certifications: 'certifications', contact: 'contact' };
 
 	const go = (id) => {
 		document.getElementById(id)?.scrollIntoView({
@@ -217,23 +217,23 @@ function App() {
 						<h1
 							data-aos="fade-up"
 							data-aos-delay="200">
-							Meet your
+							{isId ? 'Temui' : 'Meet your'}
 							<br />
-							<em>{isId ? 'pemecah masalah bisnis.' : 'business problem solver.'}</em>
+							<em>{isId ? 'mengurai masalah bisnis.' : 'business problem solver.'}</em>
 						</h1>
 
 						<p
 							className="hero-lead"
 							data-aos="fade-up"
 							data-aos-delay="300">
-							{isId ? 'Saya menghubungkan kebutuhan bisnis dengan pengalaman produk digital.' : 'I connect business needs with digital product experiences.'}
+							{isId ? 'Saya menerjemahkan kebutuhan bisnis menjadi pengalaman produk digital yang lebih baik.' : 'I connect business needs with digital product experiences.'}
 						</p>
 
 						<p
 							className="hero-body"
 							data-aos="fade-up"
 							data-aos-delay="400">
-							{isId ? 'Saya memiliki pengalaman tiga tahun di perbankan digital dalam requirement, user journey, UAT, dan proses delivery. Saat ini saya ingin membawa pengalaman tersebut ke posisi Business Analyst atau Product Owner.' : 'I’m a digital banking professional with three years of experience across requirements, user journeys, UAT, and delivery. I’m now bringing that experience into Business Analyst and Product Owner opportunities.'}
+							{isId ? 'Selama tiga tahun di perbankan digital, saya terlibat dalam penyusunan requirement, pemahaman customer journey, UAT, dan proses delivery. Pengalaman ini ingin saya kembangkan dalam peran Business Analyst atau Product Owner.' : 'I’m a digital banking professional with three years of experience across requirements, user journeys, UAT, and delivery. I’m now bringing that experience into Business Analyst and Product Owner opportunities.'}
 						</p>
 
 						<div
@@ -324,9 +324,9 @@ function App() {
 							data-aos="fade-right"
 							data-aos-duration="900">
 							<h2>
-								Good quality is not a final step.
+								{isId ? 'Kualitas bukan sekadar tahap akhir.' : 'Good quality is not a final step.'}
 								<br />
-								<em>{isId ? 'adalah pola pikir.' : 'It’s a mindset.'}</em>
+								<em>{isId ? 'dibangun sejak awal.' : 'It’s a mindset.'}</em>
 							</h2>
 						</div>
 
@@ -335,9 +335,9 @@ function App() {
 							data-aos="fade-left"
 							data-aos-duration="900"
 							data-aos-delay="150">
-							<p>{isId ? 'Saya memulai pekerjaan dengan memahami kebutuhan bisnis dan nasabah. Setelah itu, saya membantu menerjemahkannya menjadi requirement yang jelas, alur yang praktis, dan keputusan produk yang lebih baik.' : 'My work starts with understanding what the business and the customer need. I then help turn that into clear requirements, practical flows, and better product decisions.'}</p>
+							<p>{isId ? 'Saya memulai dengan memahami tujuan bisnis, kebutuhan nasabah, dan konteks prosesnya. Dari sana, saya membantu merumuskan requirement, alur yang praktis, serta keputusan produk yang dapat dipertanggungjawabkan.' : 'My work starts with understanding what the business and the customer need. I then help turn that into clear requirements, practical flows, and better product decisions.'}</p>
 
-							<p>{isId ? 'Latar belakang testing membantu saya mengajukan pertanyaan penting sejak awal, menemukan celah dalam proses, dan memastikan produk akhir tetap sesuai dengan tujuan awal.' : 'My testing background helps me ask useful questions early, spot gaps in a process, and check that the final product matches the original goal.'}</p>
+							<p>{isId ? 'Latar belakang testing membentuk cara saya bekerja: mengajukan pertanyaan yang tepat sejak awal, menemukan celah proses, dan memastikan solusi yang dibangun tetap menjawab kebutuhan awal.' : 'My testing background helps me ask useful questions early, spot gaps in a process, and check that the final product matches the original goal.'}</p>
 
 							<div className="principles">
 								<div
@@ -347,7 +347,7 @@ function App() {
 									<span>
 										{isId ? 'Kreativitas' : 'Creativity'}
 										<br />
-										<small>{isId ? 'Melihat lebih dalam.' : 'Look past the first answer.'}</small>
+										<small>{isId ? 'Menggali kebutuhan di balik masalah.' : 'Look past the first answer.'}</small>
 									</span>
 								</div>
 
@@ -358,7 +358,7 @@ function App() {
 									<span>
 										{isId ? 'Kolaborasi' : 'Collaboration'}
 										<br />
-										<small>{isId ? 'Menjaga semua pihak tetap searah.' : 'Keep people aligned.'}</small>
+										<small>{isId ? 'Menyatukan sudut pandang tim.' : 'Keep people aligned.'}</small>
 									</span>
 								</div>
 
@@ -369,7 +369,7 @@ function App() {
 									<span>
 										{isId ? 'Pola pikir berkembang' : 'Growth mindset'}
 										<br />
-										<small>{isId ? 'Terus memperbaiki proses.' : 'Keep improving the process.'}</small>
+										<small>{isId ? 'Belajar dari setiap iterasi.' : 'Keep improving the process.'}</small>
 									</span>
 								</div>
 							</div>
@@ -387,13 +387,13 @@ function App() {
 							data-aos-duration="900">
 							<div className="section-label">02 / {isId ? 'SEMUA PROYEK' : 'ALL PROJECTS'}</div>
 							<h2 className="all-projects-title">
-								<span className="project-flower coral">✿</span> All Projects <span className="project-flower lime">✿</span>
+								<span className="project-flower coral">✿</span> {isId ? 'Semua Proyek' : 'All Projects'} <span className="project-flower lime">✿</span>
 							</h2>
 						</div>
 						<p
 							data-aos="fade-left"
 							data-aos-delay="150">
-							{isId ? 'Beberapa produk digital dan customer journey dari perbankan digital.' : 'A selection of digital products and customer journeys from digital banking.'}
+							{isId ? 'Pilihan produk digital dan customer journey yang saya kerjakan di perbankan digital.' : 'A selection of digital products and customer journeys from digital banking.'}
 						</p>
 					</div>
 
@@ -418,7 +418,7 @@ function App() {
 									target="_blank"
 									rel="noreferrer"
 									onClick={(event) => event.stopPropagation()}>
-									{isId ? 'Lihat studi kasus' : 'View case study'} <ArrowUpRight size={16} />
+									{isId ? 'Lihat detail proyek' : 'View case study'} <ArrowUpRight size={16} />
 								</a>
 							</article>
 						))}
@@ -492,8 +492,8 @@ function App() {
 				<section id="certifications" className="section certifications">
 					<div className="section-label" data-aos="fade-up">04 / {isId ? 'SERTIFIKASI' : 'CERTIFICATIONS'}</div>
 					<div className="certifications-heading">
-						<h2>{isId ? 'Belajar dan terus' : 'Learning that'} <em>{isId ? 'berkembang.' : 'keeps going.'}</em></h2>
-						<p>{isId ? 'Kursus dan workshop yang membentuk cara saya memahami produk, UX, dan kerja sama dalam tim.' : 'Courses and workshops that have shaped how I think about products, UX, and working with a team.'}</p>
+						<h2>{isId ? 'Terus belajar,' : 'Learning that'} <em>{isId ? 'terus berkembang.' : 'keeps going.'}</em></h2>
+						<p>{isId ? 'Kursus dan workshop yang memperkuat cara saya memahami produk, UX, dan kolaborasi lintas fungsi.' : 'Courses and workshops that have shaped how I think about products, UX, and working with a team.'}</p>
 					</div>
 					<div className="certificate-grid">
 						{certificates.map((certificate, index) => (
@@ -530,10 +530,10 @@ function App() {
 
 							<div>
 								<h3>Testing Analyst</h3>
-								<p>{isId ? 'PT Bank Central Asia · Perbankan Digital' : 'PT Bank Central Asia · Digital Banking'}</p>
+								<p>{isId ? 'PT Bank Central Asia · Digital Banking' : 'PT Bank Central Asia · Digital Banking'}</p>
 							</div>
 
-							<p className="timeline-detail">Requirements analysis · User journey review · UAT coordination · Business validation · Cross-functional delivery</p>
+							<p className="timeline-detail">{isId ? 'Analisis requirement · Review customer journey · Koordinasi UAT · Validasi bisnis · Kolaborasi lintas fungsi' : 'Requirements analysis · User journey review · UAT coordination · Business validation · Cross-functional delivery'}</p>
 						</div>
 
 						<div
@@ -544,11 +544,11 @@ function App() {
 							<span>08/2022 — 11/2022</span>
 
 							<div>
-								<h3>{isId ? 'Intern Quality Control' : 'Quality Control Intern'}</h3>
+								<h3>{isId ? 'Magang Quality Control' : 'Quality Control Intern'}</h3>
 								<p>PT Indofood Sukses Makmur</p>
 							</div>
 
-							<p className="timeline-detail">I planned the research, organized the variables, and turned the results into practical recommendations.</p>
+								<p className="timeline-detail">{isId ? 'Merancang penelitian, mengatur variabel, dan mengolah hasilnya menjadi rekomendasi yang dapat diterapkan.' : 'I planned the research, organized the variables, and turned the results into practical recommendations.'}</p>
 						</div>
 
 						<div
@@ -587,7 +587,7 @@ function App() {
 						<p
 							data-aos="fade-up"
 							data-aos-delay="200">
-							{isId ? 'Saya terbuka untuk berdiskusi tentang Business Analysis, Product Ownership, perbankan digital, dan product delivery.' : 'I’m open to conversations about Business Analysis, Product Ownership, digital banking, and product delivery.'}
+							{isId ? 'Saya terbuka untuk berdiskusi tentang Business Analysis, Product Ownership, perbankan digital, dan pengembangan produk.' : 'I’m open to conversations about Business Analysis, Product Ownership, digital banking, and product delivery.'}
 						</p>
 
 						<a
@@ -653,14 +653,14 @@ function App() {
 							<div
 								data-aos="fade-right"
 								data-aos-delay="100">
-								<h4>{isId ? 'TANTANGAN' : 'THE CHALLENGE'}</h4>
+								<h4>{isId ? 'TANTANGAN BISNIS' : 'THE CHALLENGE'}</h4>
 								<p>{activeProject.problem}</p>
 							</div>
 
 							<div
 								data-aos="fade-left"
 								data-aos-delay="150">
-								<h4>{isId ? 'KONTRIBUSI SAYA' : 'MY CONTRIBUTION'}</h4>
+								<h4>{isId ? 'PERAN SAYA' : 'MY CONTRIBUTION'}</h4>
 								<p>{activeProject.contribution}</p>
 							</div>
 						</div>

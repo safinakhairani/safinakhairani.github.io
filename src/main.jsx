@@ -229,9 +229,9 @@ function App() {
 						<h1
 							data-aos="fade-up"
 							data-aos-delay="200">
-							{isId ? 'Temui' : 'Meet your'}
+							{isId ? 'Mengurai' : 'Making sense of'}
 							<br />
-							<em>{isId ? 'mengurai masalah bisnis.' : 'business problem solver.'}</em>
+							<em>{isId ? 'masalah bisnis.' : 'business problems.'}</em>
 						</h1>
 
 						<p
@@ -504,7 +504,7 @@ function App() {
 				<section id="certifications" className="section certifications">
 					<div className="section-label" data-aos="fade-up">04 / {isId ? 'SERTIFIKASI' : 'CERTIFICATIONS'}</div>
 					<div className="certifications-heading">
-						<h2>{isId ? 'Terus belajar,' : 'Learning that'} <em>{isId ? 'terus berkembang.' : 'keeps going.'}</em></h2>
+						<h2>{isId ? 'Terus belajar.' : 'Always'} <em>{isId ? '' : 'learning.'}</em></h2>
 						<p>{isId ? 'Kursus dan workshop yang memperkuat cara saya memahami produk, UX, dan kolaborasi lintas fungsi.' : 'Courses and workshops that have shaped how I think about products, UX, and working with a team.'}</p>
 					</div>
 					<div className="certificate-grid">
@@ -538,7 +538,7 @@ function App() {
 							className="timeline-item"
 							data-aos="fade-right"
 							data-aos-duration="800">
-							<span>06/2023 — NOW</span>
+							<span>06/2023 — {isId ? 'SEKARANG' : 'PRESENT'}</span>
 
 							<div>
 								<h3>Testing Analyst</h3>
@@ -638,7 +638,7 @@ function App() {
 
 			<footer>
 				<span>© 2026 Safina Khairani</span>
-					<span>{isId ? 'PAHAMI · ANALISIS · KEMBANGKAN' : 'TEST · ANALYZE · IMPROVE'}</span>
+					<span>{isId ? 'Pahami · Analisis · Kembangkan' : 'Test · Analyze · Improve'}</span>
 			</footer>
 
 			{/* PROJECT MODAL */}

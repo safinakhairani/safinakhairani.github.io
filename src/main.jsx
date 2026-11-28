@@ -19,6 +19,7 @@ import mentoringCertificate from './assets/certificate/mentoring ux & scrum tim 
 import workshopCertificate from './assets/certificate/workshop lisa.jpg';
 import pelatihanMicoCertificate from './assets/certificate/Pelatihan Training Mico.jpg';
 import personalHabitsCertificate from './assets/certificate/Building Personal Habbits.jpg';
+import { getLocalizedProjects, sortProjectsNewestFirst } from './utils/portfolio.js';
 
 const projects = [
 	{
@@ -107,9 +108,6 @@ const projects = [
 	},
 ];
 
-const projectYear = (year) => Number(year.split('—').pop().trim());
-const projectsNewestFirst = [...projects].sort((a, b) => projectYear(b.year) - projectYear(a.year));
-
 const indonesianProjects = {
 	'01': { tag: 'ANALISIS PRODUK', description: 'Menganalisis pengalaman perbankan myBCA di smartwatch, termasuk NFC Pay, QRIS, dan transaksi tanpa kartu.', problem: 'Layar smartwatch sangat terbatas, sehingga setiap langkah dan pesan harus disampaikan dengan ringkas dan mudah dipahami.', contribution: 'Dalam proses UAT, saya menelusuri alur dan memastikan informasi tetap akurat serta aman di Wear OS dan Watch OS.' },
 	'02': { tag: 'ANALISIS BISNIS', description: 'Menganalisis kampanye BCA yang melibatkan pengumpulan poin, partisipasi permainan, dan distribusi hadiah.', problem: 'Kampanye ini memiliki aturan yang saling berkaitan, mulai dari kelayakan nasabah hingga perhitungan poin dan pembagian hadiah.', contribution: 'Saya menyusun dan menjalankan skenario end-to-end, membandingkan hasil dengan requirement bisnis, serta membahas temuan bersama stakeholder.' },
@@ -145,7 +143,7 @@ function App() {
 	const [activeCertificate, setActiveCertificate] = useState(null);
 	const [language, setLanguage] = useState('en');
 	const isId = language === 'id';
-	const localizedProjects = projectsNewestFirst.map((project) => (isId ? { ...project, ...indonesianProjects[project.number] } : project));
+	const localizedProjects = getLocalizedProjects(sortProjectsNewestFirst(projects), isId ? indonesianProjects : {});
 	const navLabels = isId ? { about: 'profil', projects: 'proyek', skills: 'keahlian', certifications: 'sertifikasi', contact: 'kontak' } : { about: 'about', projects: 'projects', skills: 'skills', certifications: 'certifications', contact: 'contact' };
 
 	const toggleLanguage = (event) => {

@@ -67,7 +67,7 @@ const projects = [
 		tag: 'DIGITAL PRODUCT',
 		description: 'I tested the digital credit-card application journey inside the myBCA mobile app.',
 		problem: 'The application has many steps, and each validation and handoff has to work properly.',
-		contribution: 'I handled end-to-end, regression, and UAT testing, then worked with analysts and developers to resolve issues.',
+		contribution: 'I conducted end-to-end, regression, and UAT testing, then worked with analysts and developers to resolve issues.',
 		accent: 'lavender',
 	},
 	{
@@ -101,7 +101,7 @@ const projects = [
 		image: gebyarHadiahImage,
 		url: 'https://www.bca.co.id/id/informasi/news-and-features/2026/02/23/12/44/pengumuman-penerima-hadiah-gebyar-hadiah-bca-periode-1-oktober-2025-31-januari-2026',
 		tag: 'BUSINESS ANALYSIS',
-		description: 'I worked on the Gebyar Hadiah BCA campaign and its prize-recipient announcement.',
+		description: 'I supported the Gebyar Hadiah BCA campaign, including its prize-recipient announcement.',
 		problem: 'Customers checking the results need the announcement and prize information to be clear and accurate.',
 		contribution: 'I reviewed the experience and checked that the important information appeared consistently.',
 		accent: 'peach',
@@ -289,7 +289,7 @@ function App() {
 							<ShieldCheck size={18} />
 
 							<div>
-									<strong>Ready to ship</strong>
+									<strong>Ready for release</strong>
 									<small>After a careful check</small>
 							</div>
 						</div>
@@ -302,7 +302,7 @@ function App() {
 
 							<div>
 									<strong>95%+ coverage</strong>
-									<small>On major releases</small>
+									<small>Across major releases</small>
 							</div>
 						</div>
 
@@ -334,7 +334,7 @@ function App() {
 							data-aos="fade-right"
 							data-aos-duration="900">
 							<h2>
-								{isId ? 'Kualitas bukan sekadar tahap akhir.' : 'Good quality is not a final step.'}
+								{isId ? 'Kualitas bukan sekadar tahap akhir.' : 'Quality is not a final step.'}
 								<br />
 								<em>{isId ? 'dibangun sejak awal.' : 'It’s a mindset.'}</em>
 							</h2>
@@ -452,7 +452,7 @@ function App() {
 							<h2>
 								{isId ? 'Cara saya' : 'The way I'}
 								<br />
-								<em>{isId ? 'bekerja.' : 'work.'}</em>
+												<em>{isId ? 'bekerja.' : 'work.'}</em>
 							</h2>
 
 							<p>{isId ? 'Saya menggabungkan konteks bisnis, kebutuhan nasabah, analisis terstruktur, dan komunikasi yang jelas dengan tim teknis maupun non-teknis.' : 'I bring together business context, customer needs, structured analysis, and clear communication with technical and non-technical teams.'}</p>
@@ -515,7 +515,7 @@ function App() {
 								data-aos="fade-up"
 								data-aos-delay={index * 120}>
 									<span className="certificate-shade" />
-								<span className="certificate-topline">{isId ? 'SERTIFIKAT' : 'CERTIFICATE'} <ArrowUpRight size={16} /></span>
+										<span className="certificate-topline">{isId ? 'SERTIFIKAT' : 'CERTIFICATE'} <ArrowUpRight size={16} /></span>
 									<strong>{isId ? certificate.idTitle : certificate.title}</strong>
 								<span className="certificate-action">{isId ? 'Lihat sertifikat' : 'View certificate'}</span>
 							</button>

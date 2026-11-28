@@ -17,6 +17,8 @@ import seleniumLogo from './assets/tools-logo/selenium.svg';
 import microsoftLogo from './assets/tools-logo/microsoft.svg';
 import mentoringCertificate from './assets/certificate/mentoring ux & scrum tim mico.jpg';
 import workshopCertificate from './assets/certificate/workshop lisa.jpg';
+import pelatihanMicoCertificate from './assets/certificate/Pelatihan Training Mico.jpg';
+import personalHabitsCertificate from './assets/certificate/Building Personal Habbits.jpg';
 
 const projects = [
 	{
@@ -133,6 +135,8 @@ const skillIcons = [Lightbulb, Puzzle, RefreshCw, UsersRound, BriefcaseBusiness]
 const certificates = [
 	{ title: 'Mentoring UX & Scrum — Tim Mico', idTitle: 'Mentoring UX & Scrum — Tim Mico', image: mentoringCertificate },
 	{ title: 'Workshop — Lisa', idTitle: 'Workshop — Lisa', image: workshopCertificate },
+	{ title: 'Training — Mico', idTitle: 'Pelatihan — Mico', image: pelatihanMicoCertificate },
+	{ title: 'Building Personal Habits', idTitle: 'Membangun Kebiasaan Pribadi', image: personalHabitsCertificate },
 ];
 
 function App() {
@@ -541,7 +545,7 @@ function App() {
 								<p>{isId ? 'PT Bank Central Asia · Digital Banking' : 'PT Bank Central Asia · Digital Banking'}</p>
 							</div>
 
-							<p className="timeline-detail">{isId ? 'Analisis requirement · Review customer journey · Koordinasi UAT · Validasi bisnis · Kolaborasi lintas fungsi' : 'Requirements analysis · User journey review · UAT coordination · Business validation · Cross-functional delivery'}</p>
+							<p className="timeline-detail">{isId ? 'Saya menganalisis requirement, meninjau customer journey, mengoordinasikan UAT, memvalidasi kebutuhan bisnis, dan bekerja sama dengan tim lintas fungsi.' : 'I analyzed requirements, reviewed customer journeys, coordinated UAT, validated business needs, and worked with cross-functional teams.'}</p>
 						</div>
 
 						<div

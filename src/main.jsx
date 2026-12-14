@@ -28,10 +28,10 @@ const projects = [
 		title: 'myBCA on Smartwatch',
 		image: mybcaSmartwatchImage,
 		url: 'https://www.bca.co.id/id/informasi/edukatips/2026/04/21/10/50/transaksi-makin-simpel-pakai-nfc-pay-di-mybca',
-		tag: 'PRODUCT ANALYSIS',
+		tag: 'SERVICE TESTING',
 		description: 'I tested the myBCA banking experience on smartwatches, including NFC Pay, QRIS, and cardless transactions.',
-		problem: 'There is not much room on a watch screen, so every step and message needs to be easy to follow.',
-		contribution: 'During UAT, I checked the flow and made sure the information stayed accurate and secure on Wear OS and Watch OS.',
+		problem: 'A watch screen has very little room, so customers need short, clear steps to complete a transaction with confidence.',
+		contribution: 'During UAT, I checked the flow on Wear OS and Watch OS and made sure the information stayed accurate and secure.',
 		accent: 'lavender',
 	},
 	{
@@ -40,10 +40,10 @@ const projects = [
 		title: 'Flying Gacha BCA',
 		image: flyingGachaImage,
 		url: 'https://www.bca.co.id/id/Campaign/2026/gacha-berhadiah',
-		tag: 'BUSINESS ANALYSIS',
+		tag: 'BUSINESS RULES',
 		description: 'I tested a BCA campaign where customers collect points, join a game, and receive rewards.',
-		problem: 'The campaign had several rules around eligibility, points, participation, and reward distribution.',
-		contribution: 'I ran end-to-end scenarios, compared the results with the requirements, and worked with stakeholders when something did not match.',
+		problem: 'Eligibility, points, participation, and reward distribution each had their own rules, and they all had to work together.',
+		contribution: 'I ran end-to-end scenarios, compared the results with the business requirements, and worked with stakeholders when something did not match.',
 		accent: 'mint',
 	},
 	{
@@ -52,7 +52,7 @@ const projects = [
 		title: 'Pilih Gacha BCA',
 		image: pilihGachaImage,
 		url: 'https://www.bca.co.id/id/Campaign/2026/gacha-berhadiah',
-		tag: 'PRODUCT ANALYSIS',
+		tag: 'CUSTOMER JOURNEY',
 		description: 'I tested a gamified customer journey built around points, eligibility, and reward selection.',
 		problem: 'The game needed to feel simple for customers while keeping the points and rewards accurate.',
 		contribution: 'I covered different customer journeys, checked the game rules against the requirements, and raised issues before release.',
@@ -64,9 +64,9 @@ const projects = [
 		title: 'Apply Credit Card Online',
 		image: applyCreditCardImage,
 		url: 'https://www.bca.co.id/en/informasi/edukatips/2024/11/05/10/09/Bikin-Kartu-Kredit-BCA-Bisa-di-myBCA-Ini-Syarat-dan-Caranya',
-		tag: 'DIGITAL PRODUCT',
-		description: 'I tested the digital credit-card application journey inside the myBCA mobile app.',
-		problem: 'The application has many steps, and each validation and handoff has to work properly.',
+		tag: 'END-TO-END PROCESS',
+		description: 'I tested the digital credit card application journey inside the myBCA mobile app.',
+		problem: 'The application has many steps, so every validation and handoff has to work for the customer to finish without trouble.',
 		contribution: 'I conducted end-to-end, regression, and UAT testing, then worked with analysts and developers to resolve issues.',
 		accent: 'lavender',
 	},
@@ -76,7 +76,7 @@ const projects = [
 		title: 'VISA x BTS',
 		image: btsBannerImage,
 		url: 'https://promo.bca.co.id/id/all/2026/07/21/05/BTS',
-		tag: 'PRODUCT EXPERIENCE',
+		tag: 'CUSTOMER EXPERIENCE',
 		description: 'I reviewed the BCA promotion for the BTS WORLD TOUR “ARIRANG” in Jakarta.',
 		problem: 'Customers should be able to find the promotion details quickly and understand what to do next.',
 		contribution: 'I checked the main information and interactions from a customer’s point of view.',
@@ -100,7 +100,7 @@ const projects = [
 		title: 'Gebyar Hadiah BCA',
 		image: gebyarHadiahImage,
 		url: 'https://www.bca.co.id/id/informasi/news-and-features/2026/02/23/12/44/pengumuman-penerima-hadiah-gebyar-hadiah-bca-periode-1-oktober-2025-31-januari-2026',
-		tag: 'BUSINESS ANALYSIS',
+		tag: 'INFORMATION ACCURACY',
 		description: 'I supported the Gebyar Hadiah BCA campaign, including its prize-recipient announcement.',
 		problem: 'Customers checking the results need the announcement and prize information to be clear and accurate.',
 		contribution: 'I reviewed the experience and checked that the important information appeared consistently.',
@@ -109,16 +109,16 @@ const projects = [
 ];
 
 const indonesianProjects = {
-	'01': { tag: 'ANALISIS PRODUK', description: 'Menganalisis pengalaman perbankan myBCA di smartwatch, termasuk NFC Pay, QRIS, dan transaksi tanpa kartu.', problem: 'Layar smartwatch sangat terbatas, sehingga setiap langkah dan pesan harus disampaikan dengan ringkas dan mudah dipahami.', contribution: 'Dalam proses UAT, saya menelusuri alur dan memastikan informasi tetap akurat serta aman di Wear OS dan Watch OS.' },
-	'02': { tag: 'ANALISIS BISNIS', description: 'Menganalisis kampanye BCA yang melibatkan pengumpulan poin, partisipasi permainan, dan distribusi hadiah.', problem: 'Kampanye ini memiliki aturan yang saling berkaitan, mulai dari kelayakan nasabah hingga perhitungan poin dan pembagian hadiah.', contribution: 'Saya menyusun dan menjalankan skenario end-to-end, membandingkan hasil dengan requirement bisnis, serta membahas temuan bersama stakeholder.' },
-	'03': { tag: 'ANALISIS PRODUK', description: 'Menganalisis customer journey dalam permainan yang melibatkan poin, kelayakan nasabah, dan pemilihan hadiah.', problem: 'Pengalaman bermain harus terasa sederhana, sementara perhitungan poin dan pilihan hadiah tetap mengikuti aturan kampanye.', contribution: 'Saya memetakan beberapa customer journey, memvalidasi aturan permainan, dan menyampaikan temuan sebelum rilis.' },
-	'04': { tag: 'PRODUK DIGITAL', description: 'Menganalisis alur pengajuan kartu kredit digital di aplikasi myBCA.', problem: 'Proses pengajuan terdiri dari banyak tahap, sehingga validasi dan perpindahan antarproses harus konsisten.', contribution: 'Saya menangani pengujian end-to-end, regresi, dan UAT, lalu berkoordinasi dengan analis serta developer untuk menindaklanjuti temuan.' },
-	'05': { tag: 'PENGALAMAN PRODUK', description: 'Meninjau pengalaman promosi BCA untuk BTS WORLD TOUR “ARIRANG” di Jakarta.', problem: 'Nasabah perlu menemukan informasi promosi dengan cepat dan memahami langkah yang harus dilakukan berikutnya.', contribution: 'Saya meninjau informasi utama dan interaksi dari sudut pandang nasabah.' },
-	'06': { tag: 'CUSTOMER JOURNEY', description: 'Menganalisis proses pembelian tiket pesawat melalui fitur BCA Mobile Lifestyle.', problem: 'Customer journey perlu memiliki langkah yang jelas dan informasi yang konsisten sejak pencarian hingga pembayaran.', contribution: 'Saya menelusuri alur nasabah dan memeriksa titik-titik interaksi penting di sepanjang proses.' },
-	'07': { tag: 'ANALISIS BISNIS', description: 'Mendukung pengalaman kampanye Gebyar Hadiah BCA dan pengumuman penerima hadiahnya.', problem: 'Nasabah membutuhkan informasi pemenang dan hadiah yang akurat, jelas, serta mudah ditemukan.', contribution: 'Saya meninjau pengalaman tersebut dan memastikan informasi penting tersampaikan secara konsisten.' },
+	'01': { tag: 'PENGUJIAN LAYANAN', description: 'Saya menguji pengalaman perbankan myBCA di smartwatch, termasuk NFC Pay, QRIS, dan transaksi tanpa kartu.', problem: 'Layar smartwatch sangat terbatas, sehingga nasabah membutuhkan langkah yang singkat dan jelas agar yakin saat bertransaksi.', contribution: 'Dalam proses UAT, saya memeriksa alur di Wear OS dan Watch OS serta memastikan informasi tetap akurat dan aman.' },
+	'02': { tag: 'ATURAN BISNIS', description: 'Saya menguji kampanye BCA yang mengajak nasabah mengumpulkan poin, mengikuti permainan, dan menerima hadiah.', problem: 'Kelayakan nasabah, poin, partisipasi, dan pembagian hadiah memiliki aturan masing-masing yang harus berjalan selaras.', contribution: 'Saya menjalankan skenario end-to-end, membandingkan hasilnya dengan requirement bisnis, dan berkoordinasi dengan stakeholder saat ada ketidaksesuaian.' },
+	'03': { tag: 'CUSTOMER JOURNEY', description: 'Saya menguji customer journey berbasis permainan yang melibatkan poin, kelayakan nasabah, dan pemilihan hadiah.', problem: 'Permainan harus terasa sederhana bagi nasabah, dengan perhitungan poin dan hadiah yang tetap akurat.', contribution: 'Saya menguji berbagai customer journey, mencocokkan aturan permainan dengan requirement, dan menyampaikan temuan sebelum rilis.' },
+	'04': { tag: 'PROSES END-TO-END', description: 'Saya menguji alur pengajuan kartu kredit digital di aplikasi myBCA.', problem: 'Pengajuan terdiri dari banyak tahap, sehingga setiap validasi dan perpindahan proses harus berjalan baik agar nasabah dapat menyelesaikannya dengan lancar.', contribution: 'Saya melakukan pengujian end-to-end, regresi, dan UAT, lalu bekerja sama dengan analis dan developer untuk menyelesaikan temuan.' },
+	'05': { tag: 'PENGALAMAN NASABAH', description: 'Saya meninjau promosi BCA untuk BTS WORLD TOUR “ARIRANG” di Jakarta.', problem: 'Nasabah perlu menemukan detail promosi dengan cepat dan memahami langkah berikutnya.', contribution: 'Saya memeriksa informasi utama dan interaksi dari sudut pandang nasabah.' },
+	'06': { tag: 'CUSTOMER JOURNEY', description: 'Saya menguji alur pembelian tiket pesawat di BCA Mobile Lifestyle.', problem: 'Nasabah membutuhkan langkah yang jelas dan informasi yang dapat diandalkan, mulai dari pencarian tiket hingga pembayaran.', contribution: 'Saya menelusuri alur nasabah dan memeriksa interaksi penting di sepanjang proses.' },
+	'07': { tag: 'AKURASI INFORMASI', description: 'Saya mendukung kampanye Gebyar Hadiah BCA, termasuk pengumuman penerima hadiahnya.', problem: 'Nasabah yang melihat hasilnya membutuhkan pengumuman dan informasi hadiah yang jelas serta akurat.', contribution: 'Saya meninjau pengalaman tersebut dan memeriksa bahwa informasi penting tampil secara konsisten.' },
 };
 
-const skills = ['Requirements analysis', 'User journey mapping', 'Process improvement', 'Stakeholder management', 'Cross-functional collaboration'];
+const skills = ['Requirements analysis', 'User journey mapping', 'Process improvement', 'Stakeholder management', 'Cross-functional collaboration', 'UAT & regression testing', 'Test scenario design'];
 
 const tools = ['Figma', 'Postman', 'Jira', 'Selenium', 'Microsoft'];
 const toolLogos = {
@@ -129,7 +129,7 @@ const toolLogos = {
 	Microsoft: microsoftLogo,
 };
 
-const skillIcons = [Lightbulb, Puzzle, RefreshCw, UsersRound, BriefcaseBusiness];
+const skillIcons = [Lightbulb, Puzzle, RefreshCw, UsersRound, BriefcaseBusiness, ShieldCheck, CheckCircle2];
 const certificates = [
 	{ title: 'Mentoring UX & Scrum — Tim Mico', idTitle: 'Mentoring UX & Scrum — Tim Mico', image: mentoringCertificate },
 	{ title: 'Workshop — Lisa', idTitle: 'Workshop — Lisa', image: workshopCertificate },
@@ -221,29 +221,29 @@ function App() {
 							className="eyebrow"
 							data-aos="fade-up"
 							data-aos-delay="100">
-							<span className="dot" /> SAFINA KHAIRANI · {isId ? 'BISNIS DIGITAL · ANALISIS PRODUK & BISNIS' : 'DIGITAL BUSINESS · PRODUCT & BUSINESS ANALYSIS'}
+							<span className="dot" /> SAFINA KHAIRANI · PRODUCT OWNERSHIP · BUSINESS ANALYSIS · QUALITY ASSURANCE
 						</div>
 
 						<h1
 							data-aos="fade-up"
 							data-aos-delay="200">
-							{isId ? 'Mengurai' : 'Making sense of'}
+							{isId ? 'Layanan perbankan' : 'Making banking services'}
 							<br />
-							<em>{isId ? 'masalah bisnis.' : 'business problems.'}</em>
+							<em>{isId ? 'yang lebih baik.' : 'work better.'}</em>
 						</h1>
 
 						<p
 							className="hero-lead"
 							data-aos="fade-up"
 							data-aos-delay="300">
-							{isId ? 'Saya menerjemahkan kebutuhan bisnis menjadi pengalaman produk digital yang lebih baik.' : 'I connect business needs with digital product experiences.'}
+							{isId ? 'Saya menerjemahkan kebutuhan bisnis dan masalah nasabah menjadi requirement yang jelas, proses yang lebih lancar, dan rilis yang andal.' : 'I turn business needs and customer problems into clear requirements, smoother processes, and reliable releases.'}
 						</p>
 
 						<p
 							className="hero-body"
 							data-aos="fade-up"
 							data-aos-delay="400">
-							{isId ? 'Selama tiga tahun di perbankan digital, saya terlibat dalam penyusunan requirement, pemahaman customer journey, UAT, dan proses delivery. Pengalaman ini ingin saya kembangkan dalam peran Business Analyst atau Product Owner.' : 'I’m a digital banking professional with three years of experience across requirements, user journeys, UAT, and delivery. I’m now bringing that experience into Business Analyst and Product Owner opportunities.'}
+							{isId ? 'Saya memiliki tiga tahun pengalaman di perbankan digital BCA, mencakup requirement, customer journey, UAT, dan delivery. Saya ingin membawa pengalaman ini ke peran Product Owner, Business Analyst, atau Quality Assurance.' : 'I have three years of experience in digital banking at BCA, covering requirements, customer journeys, UAT, and delivery. I’m looking to bring that experience to Product Owner, Business Analyst, or Quality Assurance roles.'}
 						</p>
 
 						<div
@@ -334,9 +334,9 @@ function App() {
 							data-aos="fade-right"
 							data-aos-duration="900">
 							<h2>
-								{isId ? 'Kualitas bukan sekadar tahap akhir.' : 'Quality is not a final step.'}
+								{isId ? 'Layanan yang baik' : 'Good service'}
 								<br />
-								<em>{isId ? 'dibangun sejak awal.' : 'It’s a mindset.'}</em>
+								<em>{isId ? 'dimulai dari proses yang jelas.' : 'starts with a clear process.'}</em>
 							</h2>
 						</div>
 
@@ -345,9 +345,9 @@ function App() {
 							data-aos="fade-left"
 							data-aos-duration="900"
 							data-aos-delay="150">
-							<p>{isId ? 'Saya memulai dengan memahami tujuan bisnis, kebutuhan nasabah, dan konteks prosesnya. Dari sana, saya membantu merumuskan requirement, alur yang praktis, serta keputusan produk yang dapat dipertanggungjawabkan.' : 'My work starts with understanding what the business and the customer need. I then help turn that into clear requirements, practical flows, and better product decisions.'}</p>
+							<p>{isId ? 'Saya memulai dengan memahami tujuan bisnis, kebutuhan nasabah, dan cara kerja prosesnya. Dari sana, saya membantu merumuskan requirement yang jelas dan alur yang praktis untuk nasabah maupun tim yang menjalankannya.' : 'I start by understanding the business goal, what the customer needs, and how the process works. From there, I help shape clear requirements and practical flows for customers and the teams behind the service.'}</p>
 
-							<p>{isId ? 'Latar belakang testing membentuk cara saya bekerja: mengajukan pertanyaan yang tepat sejak awal, menemukan celah proses, dan memastikan solusi yang dibangun tetap menjawab kebutuhan awal.' : 'My testing background helps me ask useful questions early, spot gaps in a process, and check that the final product matches the original goal.'}</p>
+							<p>{isId ? 'Latar belakang testing membantu saya mengajukan pertanyaan yang tepat sejak awal, menemukan celah dalam aturan atau proses, dan memastikan hasil akhirnya sesuai dengan tujuan semula.' : 'My testing background helps me ask useful questions early, spot gaps in a rule or process, and check that the final result matches the original goal.'}</p>
 
 							<div className="principles">
 								<div
@@ -403,7 +403,7 @@ function App() {
 						<p
 							data-aos="fade-left"
 							data-aos-delay="150">
-							{isId ? 'Pilihan produk digital dan customer journey yang saya kerjakan di perbankan digital.' : 'A selection of digital products and customer journeys from digital banking.'}
+							{isId ? 'Pilihan layanan perbankan digital yang saya bantu uji dan tinjau, dari transaksi sehari-hari hingga kampanye nasabah.' : 'A selection of digital banking services I helped test and review, from everyday transactions to customer campaigns.'}
 						</p>
 					</div>
 
@@ -455,7 +455,7 @@ function App() {
 												<em>{isId ? 'bekerja.' : 'work.'}</em>
 							</h2>
 
-							<p>{isId ? 'Saya menggabungkan konteks bisnis, kebutuhan nasabah, analisis terstruktur, dan komunikasi yang jelas dengan tim teknis maupun non-teknis.' : 'I bring together business context, customer needs, structured analysis, and clear communication with technical and non-technical teams.'}</p>
+							<p>{isId ? 'Saya menghubungkan kebutuhan nasabah, aturan bisnis, dan pengujian yang terstruktur, lalu menjaga pemahaman yang sama antara tim teknis dan non-teknis.' : 'I connect customer needs, business rules, and structured testing, and keep technical and non-technical teams on the same page.'}</p>
 						</div>
 
 						<div
@@ -463,7 +463,7 @@ function App() {
 							data-aos="fade-left"
 							data-aos-duration="900"
 							data-aos-delay="150">
-							<h4>{isId ? 'KEAHLIAN BISNIS & PRODUK' : 'BUSINESS & PRODUCT SKILLS'}</h4>
+							<h4>{isId ? 'KEAHLIAN PRODUK, BISNIS & KUALITAS' : 'PRODUCT, BUSINESS & QUALITY SKILLS'}</h4>
 
 							<div className="chips">
 								{skills.map((x, index) => (
@@ -543,7 +543,7 @@ function App() {
 								<p>{isId ? 'PT Bank Central Asia · Digital Banking' : 'PT Bank Central Asia · Digital Banking'}</p>
 							</div>
 
-							<p className="timeline-detail">{isId ? 'Saya menganalisis requirement, meninjau customer journey, mengoordinasikan UAT, memvalidasi kebutuhan bisnis, dan bekerja sama dengan tim lintas fungsi.' : 'I analyzed requirements, reviewed customer journeys, coordinated UAT, validated business needs, and worked with cross-functional teams.'}</p>
+							<p className="timeline-detail">{isId ? 'Saya menganalisis requirement, meninjau customer journey, mengoordinasikan UAT, dan memvalidasi kebutuhan bisnis. Saya bekerja sama dengan stakeholder, analis, dan developer untuk menyelesaikan temuan sebelum rilis.' : 'I analyze requirements, review customer journeys, coordinate UAT, and validate business needs. I work with stakeholders, analysts, and developers to resolve issues before release.'}</p>
 						</div>
 
 						<div
@@ -589,15 +589,15 @@ function App() {
 						<h2
 							data-aos="fade-up"
 							data-aos-delay="100">
-							{isId ? 'Mari membuat' : 'Let’s create'}
+							{isId ? 'Mari membangun' : 'Let’s build'}
 							<br />
-							<em>{isId ? 'produk digital yang lebih baik.' : 'better digital experiences.'}</em>
+							<em>{isId ? 'layanan yang lebih baik.' : 'better services.'}</em>
 						</h2>
 
 						<p
 							data-aos="fade-up"
 							data-aos-delay="200">
-							{isId ? 'Saya terbuka untuk berdiskusi tentang Business Analysis, Product Ownership, perbankan digital, dan pengembangan produk.' : 'I’m open to conversations about Business Analysis, Product Ownership, digital banking, and product delivery.'}
+							{isId ? 'Saya terbuka untuk peluang sebagai Product Owner, Business Analyst, dan Quality Assurance, khususnya dalam pengembangan layanan, perbaikan proses, dan pengalaman nasabah.' : 'I’m open to Product Owner, Business Analyst, and Quality Assurance opportunities, especially in service development, process improvement, and customer experience.'}
 						</p>
 
 						<a
@@ -636,7 +636,7 @@ function App() {
 
 			<footer>
 				<span>© 2026 Safina Khairani</span>
-					<span>{isId ? 'Pahami · Analisis · Kembangkan' : 'Test · Analyze · Improve'}</span>
+					<span>{isId ? 'Pahami · Uji · Tingkatkan' : 'Understand · Test · Improve'}</span>
 			</footer>
 
 			{/* PROJECT MODAL */}
